@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Скачать Discord и Zapret</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+            background: linear-gradient(135deg, #5865F2 0%, #23272A 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            background: #fff;
+            border-radius: 16px;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+            max-width: 600px;
+            width: 100%;
+            padding: 40px;
+        }
+
+        h1 {
+            color: #23272A;
+            text-align: center;
+            margin-bottom: 10px;
+            font-size: 28px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #72767d;
+            margin-bottom: 30px;
+            font-size: 14px;
+        }
+
+        .link-card {
+            display: block;
+            text-decoration: none;
+            background: #f8f9fa;
+            border: 2px solid #e3e5e8;
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 16px;
+            transition: all 0.3s ease;
+            color: #23272A;
+        }
+
+        .link-card:hover {
+            background: #5865F2;
+            border-color: #5865F2;
+            color: #fff;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(88, 101, 242, 0.4);
+        }
+
+        .link-card:hover .link-url {
+            color: rgba(255, 255, 255, 0.8);
+        }
+
+        .link-title {
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 6px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .link-url {
+            font-size: 12px;
+            color: #72767d;
+            word-break: break-all;
+            transition: color 0.3s ease;
+        }
+
+        .icon {
+            font-size: 24px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>📥 Загрузки</h1>
+        <p class="subtitle">Нажмите на карточку, чтобы перейти по ссылке</p>
+
+        <a href="https://discord.com/api/downloads/distributions/app/installers/latest?channel=stable&platform=win&arch=x64"
+           class="link-card" target="_blank" rel="noopener noreferrer">
+            <div class="link-title">
+                <span class="icon">💬</span>
+                Скачать Discord (Windows x64)
+            </div>
+            <div class="link-url">discord.com/api/downloads/.../latest?channel=stable&platform=win&arch=x64</div>
+        </a>
+
+        <a href="https://github.com/Flowseal/zapret-discord-youtube/releases/download/2.0.0/zapret-discord-youtube-2.0.0.rar"
+           class="link-card" target="_blank" rel="noopener noreferrer">
+            <div class="link-title">
+                <span class="icon">⚡</span>
+                Скачать Zapret (v2.0.0)
+            </div>
+            <div class="link-url">github.com/Flowseal/zapret-discord-youtube/releases/download/2.0.0/...rar</div>
+        </a>
+    </div>
+</body>
+</html>
