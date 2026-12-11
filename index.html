@@ -87,6 +87,56 @@
         .icon {
             font-size: 24px;
         }
+
+        /* Блок с посланием любимому */
+        .love-note {
+            margin-top: 32px;
+            padding: 24px;
+            background: linear-gradient(135deg, #ffe0ec 0%, #ffc2d9 100%);
+            border-radius: 16px;
+            text-align: center;
+            border: 2px dashed #ff8ab5;
+            position: relative;
+            animation: softPulse 3s ease-in-out infinite;
+        }
+
+        @keyframes softPulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.015); }
+        }
+
+        .love-note .heart {
+            font-size: 28px;
+            display: inline-block;
+            animation: beat 1.2s ease-in-out infinite;
+        }
+
+        @keyframes beat {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.25); }
+        }
+
+        .love-note h2 {
+            color: #c9184a;
+            font-size: 20px;
+            margin: 10px 0 8px;
+            font-weight: 700;
+        }
+
+        .love-note p {
+            color: #8a1c3c;
+            font-size: 15px;
+            line-height: 1.6;
+            font-style: italic;
+        }
+
+        .love-note .signature {
+            margin-top: 12px;
+            font-size: 14px;
+            color: #c9184a;
+            font-style: normal;
+            font-weight: 600;
+        }
     </style>
 </head>
 <body>
@@ -111,6 +161,18 @@
             </div>
             <div class="link-url">github.com/Flowseal/zapret-discord-youtube/releases/download/2.0.0/...rar</div>
         </a>
+
+        <!-- Послание любимому мальчику -->
+        <div class="love-note">
+            <span class="heart">💖</span>
+            <h2>Любимому мальчику</h2>
+            <p>
+                Ты — моё самое тёплое место на земле. Спасибо, что ты есть,<br>
+                что каждый день с тобой становится чуть светлее,<br>
+                а сердце — чуть счастливее. Береги себя, мой хороший.
+            </p>
+            <div class="signature">С любовью, твоя ❤️</div>
+        </div>
     </div>
 </body>
 </html>
